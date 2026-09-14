@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This repository has been archived.  
+
 # Cookie Compliance For WordPress
 This WP plugin loads a cookie consent banner at the bottom of the page and provides a visitor with a settings modal, allowing a visitor to turn cookie settings on/off and read cookie disclaimers.
 
